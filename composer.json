@@ -1,5 +1,5 @@
 {
-    "name": "atwx/whatsapp",
+    "name": "atwx/conversation-whatsapp",
     "description": "A silverstripe module for the usage of whatsapp",
     "type": "silverstripe-vendormodule",
     "keywords": [
