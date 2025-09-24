@@ -1,0 +1,6 @@
+Atwx\Conversation\Models\Project:
+  extensions:
+    - Atwx\WhatsApp\Extensions\ProjectWhatsAppExtension
+Atwx\Conversation\Models\Message:
+  extensions:
+    - Atwx\WhatsApp\Extensions\MessageWhatsAppExtension
